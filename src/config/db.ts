@@ -12,6 +12,7 @@ const prisma = new PrismaClient({
 const connectDB = async () => {
 	try {
 		await prisma.$connect();
+		await prisma.$queryRaw`SELECT 1`;
 		console.log('DB connect success full');
 	} catch (error) {
 		console.error(`Database connection error:`, error);
