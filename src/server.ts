@@ -1,5 +1,5 @@
 import env from './config/env';
-import app from './routes';
+import app from './app.routes';
 import { connectDB, disconnectDB } from './config/db';
 
 const port = env.APP_PORT;
